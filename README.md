@@ -1,2 +1,2 @@
 # Reproducible-R-code-for-data-visuzlization
-Work for data visualization using R
+Works for data visualization using R
